@@ -12,7 +12,7 @@ If you have an IoT project that needs low-power, long-range wireless, and you on
 
 As a hobbyist, here's a few things you can do to contribute:
 
-1. Read about how to [[Get Started with Node Development]].
+1. Read some of our [[Node Tutorials]] to get started quickly.
 2. Join the [[TTN NYC Meetup Group|http://www.meetup.com/The-Things-Network-NYC-Community-Meetup/]] or a [[group in your area|List of US Meetups]].
 3. Share your project ideas and progress by tweeting to [[@thethingsnyc|https://twitter.com/thethingsnyc]]. Use our [[Application Worksheet]] 
 4. [[Promote TTN]] in your online and offline social networks.
