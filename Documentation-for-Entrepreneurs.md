@@ -16,3 +16,4 @@ As an entrepreneur, you should consider a few things:
 2. To keep up-to-date, join the [[TTN NYC Meetup Group|http://www.meetup.com/The-Things-Network-NYC-Community-Meetup/]] or a [[group in your area|List of US Meetups]].
 3. Leverage our [[reference implementations]] to jump-start your development.
 4. Tweet about your IoT project to [[@thethingsnyc|https://twitter.com/thethingsnyc]].
+5. Contact Terry (terry@thethings.nyc) to discuss partnership opportunities.
