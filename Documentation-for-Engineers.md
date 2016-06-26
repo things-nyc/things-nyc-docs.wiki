@@ -18,4 +18,4 @@ As an engineer, here's a few things you can do to contribute:
 4. Use our [[Application Worksheet]] to see if TTN could work for your project.
 5. [[Tell People about TTN|Promote TTN]], especially with colleagues and at trade shows.
 6. Contribute to [[reference implementations]], and consider open-sourcing your projects whenever possible.
-7. Write and share your IoT/LPWAN/LoRaWAN/TTN-related whitepapers by tweeting to [[@thethingsnyc|https://twitter.com/thethingsnyc]] or via email to [[cmerck@thethings.nyc]].
+7. Write and share your IoT/LPWAN/LoRaWAN/TTN-related whitepapers by tweeting to [[@thethingsnyc|https://twitter.com/thethingsnyc]] or via email to [[cmerck@thethings.nyc|mailto:cmerck@thethings.nyc]].
