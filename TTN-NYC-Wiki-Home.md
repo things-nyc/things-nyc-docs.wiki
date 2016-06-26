@@ -14,5 +14,5 @@ Documentation is categorized by audience:
 2. [[Documentation for Hobbyists]]
 3. [[Documentation for Engineers]]
 4. [[Documentation for Teachers]]
-5. Documentation for Entrepreneurs]]
-6. Documentation for Public Officials]]
+5. [[Documentation for Entrepreneurs]]
+6. [[Documentation for Public Officials]]
