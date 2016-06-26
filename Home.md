@@ -1,7 +1,7 @@
 The Things Network New York Wiki
 ---
 
-The Purpose of The Things Network New York (TTN NYC) is to facilitate a free and open source Internet of Things data network owned and operated by its users in the five boroughs of New York City.
+The Purpose of The Things Network New York (TTN NYC) is to facilitate a free and open source Internet of Things data network owned and operated by its users in the five boroughs of New York City. We also promote TTN communities throughout the country.
 
 The purpose of this Wiki is:
 
