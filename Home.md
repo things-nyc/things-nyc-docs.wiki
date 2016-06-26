@@ -13,6 +13,6 @@ Documentation is categorized by audience:
 1. [[Documentation for Community Activists]]
 2. [[Documentation for Hobbyists]]
 3. [[Documentation for Engineers]]
-4. [[Documentation for Teachers]]
+4. [[Documentation for Teachers and Researchers]]
 5. [[Documentation for Entrepreneurs]]
 6. [[Documentation for Public Officials]]
